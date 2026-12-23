@@ -1,1 +1,17 @@
-/data
+# dataset
+/data/
+
+# Secrets
+.env
+
+# Python version
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# Tableau
+*.twbx
+*.hyper
+
+# macOS
+.DS_Store
